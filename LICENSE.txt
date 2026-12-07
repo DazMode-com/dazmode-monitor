@@ -1,0 +1,39 @@
+DazMode Monitor - Licence Agreement
+Version 1.0, November 22, 2026
+
+This agreement is between you and NewAngle Technologies Inc. ("NewAngle", "we"), the maker of DazMode Monitor (the "Software"). By clicking "I accept", or by installing or using the Software, you agree to it. If you do not agree, click "Decline" and do not use the Software.
+
+1. Free of charge
+The Software is provided free of charge, for personal and business use, on as many computers as you like. You do not have to pay anything to use it. Tips through the "Support DazMode Monitor" link are voluntary, buy nothing, unlock nothing, and are not tax-deductible donations.
+
+2. What you may not do
+- Sell the Software, or charge for copying, distributing or installing it.
+- Reverse engineer, decompile or disassemble the parts of the Software made by NewAngle, except where the law allows it despite this limit.
+- Remove or change this agreement, the copyright notices or the third-party notices.
+
+3. A monitoring aid, not a safety device
+The Software shows readings from your computer's sensors, from other programs (such as HWiNFO and aquasuite) and from network checks, and can alert you when a reading crosses a limit. It is a convenience. It is not a safety device and must not be relied on to protect equipment, data or people. It does not replace leak detection, pump, flow or temperature protection built into hardware, or your own checks. Readings can be wrong, late or missing, and alerts can fail to appear, for example when a sensor, driver, program, network or Windows itself misbehaves, or when alerts are paused or switched off.
+
+4. No warranty
+The Software is provided "as is" and "as available", without warranty of any kind, express or implied, including any warranty of merchantability, fitness for a particular purpose, accuracy or non-infringement. We do not promise that it will work without errors or interruptions, or on your hardware.
+
+5. No liability
+To the fullest extent the law allows, NewAngle and its directors, employees and suppliers are not liable for any damage or loss arising from the use of, or inability to use, the Software. This includes, without limitation, damage to hardware, coolant leaks or spills, overheating, data loss, lost time or profit, and alerts that were missed, late or wrong, even if we were told such damage was possible. Where the law does not allow liability to be excluded, our total liability is limited to the amount you paid for the Software, which is zero.
+Some places do not allow some of these exclusions or limits. In those places they apply only as far as the law allows, and this agreement does not take away rights that consumer protection law gives you and that cannot be waived.
+
+6. Your data
+The Software works on your computer. It sends no readings, usage data or personal information to NewAngle. To check your internet connection it sends small test messages (pings and DNS queries) to public services, by default 1.1.1.1 (Cloudflare) and 8.8.8.8 (Google); you can change or switch off these checks in Settings. If you enter a UniFi gateway or turn on LAN sharing, the Software talks to your gateway or to your other computers on your local network only. Keys you enter are stored encrypted on your computer.
+
+7. Third-party components
+The Software includes components made by others, each under its own licence (for example the MIT, Apache 2.0 and Mozilla Public License 2.0). They are listed, with their licences and where to get their source code, under About > Third-party notices. Nothing in this agreement limits your rights under those licences.
+
+8. Updates and ending this agreement
+We may release new versions with a new version of this agreement, which you will be asked to accept. This agreement ends if you break it; you must then stop using the Software and delete it. You may end it at any time by uninstalling the Software.
+
+9. Law
+This agreement is governed by the laws of the Province of Ontario and the federal laws of Canada that apply there. Any dispute will be heard by the courts of Ontario, unless the law of the place where you live requires otherwise.
+
+10. Whole agreement
+This is the whole agreement about the Software between you and NewAngle. If a part of it cannot be enforced, the rest still applies.
+
+NewAngle Technologies Inc.
