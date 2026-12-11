@@ -2,6 +2,11 @@
 
 What's new in each version of DazMode Monitor. Download the latest version from [Releases](../../releases).
 
+## 0.9.4.1 (December 11, 2026)
+
+- Hover cards no longer have a white frame around them.
+- About and the tray menu show the full version number ("0.9.4.1"). In the office view, a PC on 0.9.4 is now marked as older than one on 0.9.4.1.
+
 ## 0.9.4 (December 11, 2026)
 
 - **Hover cards now work on the Windows 11 taskbar.** Hover over any tray icon to see the card with the value, the minimum and maximum since start and the 5-minute graph, in pinned icons and in the hidden icons (^) alike. In 0.9.3 Windows showed only the plain text tooltip instead.
