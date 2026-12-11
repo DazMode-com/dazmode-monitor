@@ -2,10 +2,14 @@
 
 What's new in each version of DazMode Monitor. Download the latest version from [Releases](../../releases).
 
+## 0.9.4 (December 11, 2026)
+
+- **Hover cards now work on the Windows 11 taskbar.** Hover over any tray icon to see the card with the value, the minimum and maximum since start and the 5-minute graph, in pinned icons and in the hidden icons (^) alike. In 0.9.3 Windows showed only the plain text tooltip instead.
+
 ## 0.9.3 (December 1, 2026)
 
 - **Volume from the tray:** middle-click the speaker icon to mute or unmute. Turn the mouse wheel over it to change the volume by 2 % per notch (turning it up also unmutes). Clicking "Vol" in the panel's status strip mutes too. A left click still opens the panel.
-- **Hover cards:** hovering over any tray icon, including other office PCs' icons, now shows a card in the panel's theme. It has the reading's name, its value in the status colour, the minimum and maximum since start, a 5-minute graph, and "Warning", "Alert" or "No data" when needed.
+- **Hover cards:** hovering over any tray icon, including other office PCs' icons, now shows a card in the panel's theme. It has the reading's name, its value in the status colour, the minimum and maximum since start, a 5-minute graph, and "Warning", "Alert" or "No data" when needed. (On Windows 11 the card only appears from 0.9.4; 0.9.3 showed the plain text tooltip.)
 - **Coolant reminder** for PCs with aquasuite: in Settings > Loop, enter the date the loop was filled and how often to change the coolant (12 months by default). The panel's loop card shows the coolant's age, turns yellow 30 days before a change is due and red once it's due. When it's due you get one quiet Windows notification, repeated weekly until you change it, with no sound and no flashing icon. From the tray, "Alerts" then offers "Remind me in a week" and "Coolant changed today". You can also add a link to your favourite coolant shop. The dates stay on each PC and are never shared or exported. Leave the date empty to turn the reminder off.
 - **Office view:** a PC whose coolant change is due shows "coolant change due" in its group header, and the main PC gets the same reminder ("Back-room PC: coolant change due").
 - **Office view:** each PC's group header shows the DazMode Monitor version it runs. It turns yellow when that PC has an older version than this one, with the tooltip "update this PC".
